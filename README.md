@@ -1,5 +1,7 @@
 # Path Drift
 
+> **Get the build:** [`PathDrift-1.0.0.zip`](../../releases/latest) — unzip and double-click, no install.
+
 **Stop guessing if your accelerator IPs are still good. Watch the latency curve drift in real time.**
 
 You picked the fastest IP once. Does it stay fast? Path Drift ping/HTTP-monitors your hosts IPs in the background and draws the drift curve — so you can see when an IP degrades, jitters, or times out, and swap to a better one.
